@@ -9,14 +9,7 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-cv",
-          title: "cv",
-          description: "This is a description of the page. You can modify it in &#39;_pages/cv.md&#39;. You can also change or remove the top pdf download button.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
-        },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
+  },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
         
           title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
@@ -43,34 +36,7 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-joined-bytedance-seed-as-a-research-intern",
-          title: '💼 Joined Bytedance Seed as a Research Intern',
-          description: "",
-          section: "News",},{id: "news-released-infiagent-dabench-a-comprehensive-benchmark-for-agentic-data-analysis",
-          title: '🚀 Released InfiAgent-DABench, a comprehensive benchmark for Agentic Data Analysis.',
-          description: "",
-          section: "News",},{id: "news-two-papers-accepted-etr-multi-agent-collaboration-to-acl-2024-and-infiagent-agent-evaluation-to-icml-2024",
-          title: '🎉 Two papers accepted: ETR (Multi-Agent Collaboration) to ACL 2024 and InfiAgent (Agent...',
-          description: "",
-          section: "News",},{id: "news-joined-zhipu-ai-glm-team-as-a-technical-intern",
-          title: '💼 Joined Zhipu AI (GLM Team) as a Technical Intern',
-          description: "",
-          section: "News",},{id: "news-glm-4-5-is-released-blog-technical-report",
-          title: '🚀 GLM-4.5 is released! Blog Technical Report',
-          description: "",
-          section: "News",},{id: "news-glm-4-6-is-released-blog",
-          title: '🚀 GLM-4.6 is released! Blog',
-          description: "",
-          section: "News",},{id: "news-glm-4-7-is-released-blog",
-          title: '🚀 GLM-4.7 is released! Blog',
-          description: "",
-          section: "News",},{id: "news-glm-5-is-released-blog-technical-report",
-          title: '🚀 GLM-5 is released! Blog Technical Report',
-          description: "",
-          section: "News",},{id: "news-i-have-left-zhipu-ai-after-one-amazing-year-huge-thanks-to-the-glm-o-team-it-was-a-privilege-building-something-great-together-wishing-everyone-the-very-best-ahead",
-          title: '👋 I have left Zhipu AI after one amazing year. Huge thanks to...',
-          description: "",
-          section: "News",},{id: "projects-project-1",
+            },},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
           section: "Projects",handler: () => {
@@ -126,24 +92,10 @@ ninja.data = [{
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/introduction-to-machine-learning/";
             },},{
-        id: 'social-cv',
-        title: 'CV',
-        section: 'Socials',
-        handler: () => {
-          window.open("/assets/pdf/example_pdf.pdf", "_blank");
-        },
-      },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
         handler: () => {
           window.open("mailto:%7A%77%63%68%61%69@%7A%6A%75.%65%64%75.%63%6E", "_blank");
-        },
-      },{
-        id: 'social-scholar',
-        title: 'Google Scholar',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://scholar.google.com/citations?user=m9a1Uu0AAAAJ", "_blank");
         },
       },];
