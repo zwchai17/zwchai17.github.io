@@ -20,10 +20,8 @@ def load_scholar_user_id() -> str:
             config = yaml.safe_load(f)
         scholar_user_id = config.get("scholar_userid")
         if not scholar_user_id:
-            print(
-                "No 'scholar_userid' found in the configuration file. Please add 'scholar_userid' to _data/socials.yml."
-            )
-            sys.exit(1)
+            print("No Scholar profile configured. Skipping citation updates.")
+            sys.exit(0)
         return scholar_user_id
     except yaml.YAMLError as e:
         print(

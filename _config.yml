@@ -160,10 +160,6 @@ newsletter:
 collections:
   books:
     output: true
-  news:
-    defaults:
-      layout: post
-    output: true
   projects:
     output: true
   teachings:
@@ -211,6 +207,8 @@ exclude:
   - _posts/
   - _pages/blog.md
   - _pages/publications.md
+  - _pages/cv.md
+  - assets/pdf/example_pdf.pdf
   - _pages/books.md
   - _pages/projects.md
   - _pages/teaching.md
