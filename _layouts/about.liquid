@@ -1,65 +1,47 @@
 ---
 layout: default
 ---
-<div class="post text-center">
+<div class="reading-page">
+  <figure class="quotation">
+    <div class="section-number">§ 43</div>
+    <blockquote>
+      <p lang="de">
+        „… Die Bedeutung eines Wortes<br>
+        ist sein <button type="button" aria-pressed="false">Gebrauch</button> in der Sprache.“
+      </p>
+      <svg class="word-link" aria-hidden="true">
+        <path fill="none" stroke="currentColor" pathLength="1"></path>
+        <circle r="2.6" fill="currentColor"></circle>
+        <circle r="2.6" fill="currentColor"></circle>
+      </svg>
+      <p lang="en">“… The meaning of a word is its <button type="button" aria-pressed="false">use</button> <span>in the language.”</span></p>
+    </blockquote>
+    <figcaption>Ludwig Wittgenstein, <cite lang="de">Philosophische Untersuchungen</cite></figcaption>
+  </figure>
+
   <header class="post-header">
     {% if page.profile.image %}
       {% assign image_path = page.profile.image | prepend: 'assets/img/' %}
-      <div class="mx-auto" style="width: 160px; max-width: 100%;">
-        {% include figure.liquid loading="eager" path=image_path class="img-fluid z-depth-1 rounded" sizes="160px" alt=site.first_name cache_bust=true %}
-      </div>
+      {% include figure.liquid loading="eager" path=image_path class="portrait" sizes="128px" width="128" height="128" alt=site.first_name cache_bust=true %}
     {% endif %}
-    <h1 class="post-title">
-      <span class="name-english">
-        {{- site.first_name }}
-        {{ site.last_name -}}
-      </span>
+    <h1>
+      {{ site.first_name }}
+      {{ site.last_name }}
       {% if site.chinese_name -%}
-        <span class="name-chinese d-inline-block" lang="zh">{{ site.chinese_name }}</span>
+        <span lang="zh">{{ site.chinese_name }}</span>
       {%- endif %}
     </h1>
     {% if site.data.socials.email %}
       <a href="mailto:{{ site.data.socials.email | escape }}">{{ site.data.socials.email | escape }}</a>
     {% endif %}
   </header>
-
-  <article>
-    {{ content }}
-    <!-- Quote -->
-    <div
-      class="quote-container"
-      style="text-align: center; margin: 32px auto; max-width: 42rem; padding: 25px 0; border-top: 1px solid var(--global-divider-color); border-bottom: 1px solid var(--global-divider-color);"
-    >
-      <p style="font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 1.25rem; margin-bottom: 12px; color: var(--global-text-color);">
-        "...Die <span data-pair="meaning">Bedeutung</span> eines <span data-pair="word">Wortes</span>
-        <span class="lg-break">ist sein <span data-pair="use">Gebrauch</span> in der <span data-pair="language">Sprache</span>."</span>
-      </p>
-      <p style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 1.05rem; opacity: 0.85; margin-bottom: 15px; color: var(--global-text-color);">
-        "...The <span data-pair="meaning">meaning</span> of a <span data-pair="word">word</span> is its <span data-pair="use">use</span>
-        <span class="lg-break">in the <span data-pair="language">language</span><span class="lg-period">.</span>"</span>
-      </p>
-      <p style="font-size: 0.9rem; opacity: 0.7; font-style: normal; color: var(--global-text-color); margin: 0;">
-        — Ludwig Wittgenstein, <i>Philosophische Untersuchungen</i>, §43
-      </p>
-    </div>
-
-    <dialog id="language-game" aria-label="Language game" aria-describedby="lg-controls">
-      <div class="lg-title" aria-live="polite" aria-atomic="true">
-        <div class="lg-numeral" aria-hidden="true"></div>
-        <div class="lg-phrase"><span></span> a <em>match</em>.</div>
-      </div>
-      <div class="lg-verses"></div>
-      <div class="lg-art" aria-hidden="true"></div>
-      <div class="lg-seal" lang="zh" aria-hidden="true">柴</div>
-      <p id="lg-controls" class="sr-only">Tap or press Enter to continue. Move the left match with your pointer or arrow keys. Escape to exit.</p>
-    </dialog>
-    <script defer src="{{ '/assets/js/match-rally.js' | relative_url | bust_file_cache }}"></script>
-    <script defer src="{{ '/assets/js/language-game.js' | relative_url | bust_file_cache }}"></script>
-
-    <script
-      type="text/javascript"
-      id="clustrmaps"
-      src="//cdn.clustrmaps.com/map_v2.js?cl=003f88&w=269&t=t&d=6ye_G0yn9gsTbfhb8oiyC63kUldgSEoJ9OhqXA8B8vc&co=ffffff&cmo=d0021b&cmn=d0021b&ct=003f88"
-    ></script>
-  </article>
+  {{ content }}
+  {% include tea-break.liquid %}
+  <script src="{{ '/assets/js/quotation.js' | relative_url | bust_file_cache }}"></script>
+  <script src="{{ '/assets/js/tea-break.js' | relative_url | bust_file_cache }}"></script>
+  <script
+    type="text/javascript"
+    id="clustrmaps"
+    src="//cdn.clustrmaps.com/map_v2.js?cl=003f88&w=269&t=t&d=6ye_G0yn9gsTbfhb8oiyC63kUldgSEoJ9OhqXA8B8vc&co=ffffff&cmo=d0021b&cmn=d0021b&ct=003f88"
+  ></script>
 </div>
