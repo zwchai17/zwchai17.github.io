@@ -31,9 +31,15 @@ layout: default
         <span lang="zh">{{ site.chinese_name }}</span>
       {%- endif %}
     </h1>
-    {% if site.data.socials.email %}
-      <a href="mailto:{{ site.data.socials.email | escape }}">{{ site.data.socials.email | escape }}</a>
-    {% endif %}
+    <div class="profile-links">
+      <a class="moonshot-link" href="https://www.moonshot.ai/" target="_blank" rel="noopener noreferrer" aria-label="@moonshot (Moonshot AI)">
+        <img src="{{ '/assets/img/moonshot.ico' | relative_url | bust_file_cache }}" width="16" height="16" alt="">
+        @moonshot
+      </a>
+      {% if site.data.socials.email %}
+        <a href="mailto:{{ site.data.socials.email | escape }}">{{ site.data.socials.email | escape }}</a>
+      {% endif %}
+    </div>
   </header>
   {{ content }}
   {% include tea-break.liquid %}
