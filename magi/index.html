@@ -67,7 +67,7 @@ sitemap: false
           <rect x="735" y="123" width="254" height="96" />
           <text x="862" y="194">待機中</text>
         </g>
-        <g class="cpu">
+        <g class="cpu" id="melchior">
           <g transform="translate(1000) scale(-1 1)">
             <use href="#side" />
             <use href="#side" />
@@ -75,7 +75,7 @@ sitemap: false
           <text x="832" y="399" textLength="263" lengthAdjust="spacingAndGlyphs">MELCHIOR·1</text>
           <text x="818" y="477"></text>
         </g>
-        <g class="cpu">
+        <g class="cpu" id="balthasar">
           <g>
             <use href="#top" />
             <use href="#top" />
@@ -83,7 +83,7 @@ sitemap: false
           <text x="500" y="157" textLength="341" lengthAdjust="spacingAndGlyphs">BALTHASAR·2</text>
           <text x="500" y="223"></text>
         </g>
-        <g class="cpu">
+        <g class="cpu" id="casper">
           <g>
             <use href="#side" />
             <use href="#side" />
@@ -93,8 +93,19 @@ sitemap: false
         </g>
       </svg>
       <form autocomplete="off">
-        <input name="q" type="text" maxlength="256" aria-label="提案" placeholder="输入问题，交由 MAGI 表决" required spellcheck="false" />
-        <button>表决</button>
+        <label for="q" lang="en"><span>COMMAND</span></label>
+        <input
+          id="q"
+          name="q"
+          type="text"
+          maxlength="256"
+          aria-label="COMMAND · 输入议题"
+          placeholder="输入议题"
+          required
+          spellcheck="false"
+          enterkeyhint="send"
+        />
+        <button>表决<small lang="en" aria-hidden="true">EXECUTE</small></button>
       </form>
       <output></output>
     </main>

@@ -32,9 +32,18 @@ layout: default
       {%- endif %}
     </h1>
     <div class="profile-links">
-      <a class="moonshot-link" href="{{ '/magi/' | relative_url }}" aria-label="@moonshot · MAGI">
-        <img src="{{ '/assets/img/moonshot.ico' | relative_url | bust_file_cache }}" width="16" height="16" alt="">
-        @moonshot
+      <a class="moonshot-link" href="{{ '/magi/' | relative_url }}" aria-label="@moonshot / @NERV · MAGI">
+        <span>
+          <img src="{{ '/assets/img/moonshot.ico' | relative_url | bust_file_cache }}" width="16" height="16" alt="">
+          @moonshot
+        </span>
+        <span class="nerv" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="21" height="21" fill="currentColor">
+            <path d="M1 39 37 1l-2 8 2-1-2 6-5 5 8-2-3 6 2 1-6 4-9 1 6 3-8 4-3-2-2 2-8-1z"/>
+            <path d="m11 31 19-20-10 13 11-3-13 6-4 4 6 1-9 1z" fill="white"/>
+          </svg>
+          @NERV
+        </span>
       </a>
       {% if site.data.socials.email %}
         <a href="mailto:{{ site.data.socials.email | escape }}">{{ site.data.socials.email | escape }}</a>

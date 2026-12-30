@@ -161,7 +161,7 @@
   font-weight: 400;
   color: #46494e;
 }
-.reading-page .post-header span {
+.reading-page .post-header h1 span {
   margin-left: 0.28em;
   color: inherit;
 }
@@ -182,9 +182,37 @@
   text-underline-offset: 3px;
 }
 .reading-page .profile-links .moonshot-link {
-  gap: 5px;
+  position: relative;
   color: var(--ink);
   font-weight: 500;
+  text-decoration: none;
+}
+.moonshot-link > span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.moonshot-link .nerv {
+  position: absolute;
+  inset: 0;
+  justify-content: center;
+  gap: 3px;
+  color: #a01817;
+  font:
+    bold 18px/1 "Times New Roman",
+    serif;
+  letter-spacing: -0.055em;
+  opacity: 0;
+}
+.moonshot-link:is(:hover, :focus-visible, :active) span:first-child {
+  opacity: 0;
+}
+.moonshot-link:is(:hover, :focus-visible, :active) .nerv {
+  opacity: 1;
+}
+.moonshot-link:focus-visible {
+  outline: 1px dotted #a01817;
+  outline-offset: 2px;
 }
 .reading-page .profile-links a + a::before {
   content: "";
