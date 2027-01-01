@@ -181,36 +181,20 @@
   color: var(--soft);
   text-underline-offset: 3px;
 }
-.reading-page .profile-links .moonshot-link {
-  position: relative;
-  color: var(--ink);
-  font-weight: 500;
-  text-decoration: none;
-}
-.moonshot-link > span {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-}
-.moonshot-link .nerv {
-  position: absolute;
-  inset: 0;
-  justify-content: center;
+.reading-page .profile-links .nerv-link {
   gap: 3px;
   color: #a01817;
   font:
     bold 18px/1 "Times New Roman",
     serif;
   letter-spacing: -0.055em;
-  opacity: 0;
+  text-decoration: none;
 }
-.moonshot-link:is(:hover, :focus-visible, :active) span:first-child {
-  opacity: 0;
+.reading-page .profile-links .nerv-link:is(:hover, :focus-visible, :active) {
+  color: #801211;
+  text-decoration: underline;
 }
-.moonshot-link:is(:hover, :focus-visible, :active) .nerv {
-  opacity: 1;
-}
-.moonshot-link:focus-visible {
+.nerv-link:focus-visible {
   outline: 1px dotted #a01817;
   outline-offset: 2px;
 }
